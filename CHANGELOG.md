@@ -13,6 +13,9 @@ and this project adheres to
 - Markdown: add a built-in `figure_captions` extension (enable it with
   `--extras figure_captions`) that renders standalone images as a `<figure>`
   captioned with their alt text
+- CLI: add an opt-in `--input-images DIR` option that sets the folder used to
+  resolve relative images of the preceding `--input` (default: the current
+  working directory)
 
 ### Fixed
 
